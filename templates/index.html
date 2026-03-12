@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog personal</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar_logo">
+            <img src="../static/css/logo.png" alt="Logo de Codigo Espinoza">Blog Personal
+        </div>
+        <ul class="navbar_navegacion">
+            <li class="navbar_navegacion_item"><a href="#" class="navbar_link">Recientes</a></li>
+            <li class="navbar_navegacion_item"><a href="#" class="navbar_link">Calendario</a></li>
+        </ul>
+    </header>
+
+    <main class="main">
+        <section>
+            <h2>Agregar una nueva entrada</h2>
+            <form class="form" method="POST">
+                <p class="form input">
+                    <label for="titulo" class="form_label">Título: </label>
+                    <input type="text" name="tit" id="titulo" class="title">
+                </p>
+
+                <p class="form input">
+                    <label for="entry" class="form_label">Contenido: </label>
+                    <textarea name="content" id="entry" class="form_textarea"></textarea>
+                </p>
+
+                <button type="submit" class="form_submit">Agregar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Entradas Recientes:</h2>
+            <article class="entry">
+                <div>
+                    <h3 class="entry_title">Día de gimnasio y aprender Flask</h3>
+                    <time datetime="23-08-2025" class="entry_date">* 11-03-2026</time>
+                </div>
+                <p class="entry_content">
+                    Hoy fui al gym, hice rutina de espalda y biceps. Además estudié flask.
+                </p>
+            </article>
+
+            {% for entrada in entradas %}
+            <article class="entry">
+                <div>
+                    <h3 class="entry_title">{{entrada.titulo}}</h3>
+                    <time datetime={{entrada.fecha}} class="entry_date">* {{entrada.fecha_formato}}</time>
+                </div>
+                <p class="entry_content">
+                    {{entrada.contenido}}
+                </p>
+            </article>
+            {% endfor %}
+        </section>
+
+    </main>
+
+    <footer class="footer">
+    <div class="footer_content">
+        <section class="left">
+            <a class="footer_item">Creada por Iván Espinoza</a>
+            <a class="footer_item">Mira nuestros otros proyectos</a>
+        </section>
+
+        <section class="right">
+            <div class="footer_column">
+                <a class="footer_item">Recientes</a>
+                <a class="footer_item">Calendario</a>
+            </div>
+
+            <div class="footer_column">
+                <a class="footer_item">Acerca de</a>
+                <a class="footer_item">Cómo fue hecho esto</a>
+            </div>
+        </section>
+    </div>
+</footer>
+</body>
+</html>

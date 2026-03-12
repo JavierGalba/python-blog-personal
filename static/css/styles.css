@@ -1,0 +1,151 @@
+html {
+    font-family: Lato, sans-serif;
+}
+
+body {
+    background-color: #121212; /* Fondo oscuro */
+    color: #e1e1e1; /* Texto claro */
+}
+
+a {
+    color: #1e88e5; /* Color azul brillante para los enlaces */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    max-width: 840px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 24px
+}
+
+.navbar_logo{
+    display: flex;
+    align-center: center;
+    color: #1e88e5;
+    font-weight: bold;
+}
+
+.navbar_logo img{
+    width: 100px;
+    height: 100px;
+    margin-right: 20px;
+}
+
+.navbar_navegacion {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+}
+
+.navbar_navegacion_item {
+    margin-left: 50px;
+}
+
+.main {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.form {
+    width: 100%;
+}
+
+.form_label{
+    padding: 10px 0;
+    display: block;
+    margin-bottom: 10px
+}
+
+.form_title, .form_textarea {
+    width: 650px;
+    font-size: 18px;
+    padding: 12px 0px;
+    background-color: #2d2d2d;
+    border: none;
+    color: #e1e1e1;
+}
+
+.form_submit {
+    background-color: #1e88e5;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 30px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Interacción del botón de envío */
+.form_submit:hover {
+    background-color: #1565c0;
+}
+
+/* Estilo de la entrada (Entry) */
+.entry {
+    background-color: #1f1f1f;
+    margin-top: 50px;
+}
+
+.entry_title {
+    display: inline;
+    font-size: 16px;
+}
+
+.entry_date {
+    color: #1e88e5;
+    font-style: italic;
+}
+
+.entry_content {
+    font-size: 16px;
+    line-height: 150%;
+}
+
+/* Estructura del Footer */
+.footer {
+    background-color: #1f1f1f;
+    padding: 40px 0;
+    margin-top: 50px;
+    border-top: 4px solid #1e88e5;
+    font-size: 12px;
+}
+
+.footer_content {
+    max-width: 640px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer .left {
+    flex-grow: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer .right {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer_column {
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+}
+
+.footer_item {
+    margin-bottom: 5px;
+    text-decoration: none;
+}
